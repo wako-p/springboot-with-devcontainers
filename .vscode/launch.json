@@ -1,0 +1,28 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run(develop)",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "jp.wako.example.demo.DemoApplication",
+      "projectName": "demo",
+      "args": [
+        "--spring.profiles.active=develop"
+      ],
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Run(product)",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "jp.wako.example.demo.DemoApplication",
+      "projectName": "demo",
+      "args": [
+        "--spring.profiles.active=product"
+      ],
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
